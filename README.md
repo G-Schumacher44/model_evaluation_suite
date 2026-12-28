@@ -1,4 +1,4 @@
-<file name=0 path=/Users/garrettschumacher/Documents/git_repos/model_evaluation_suite/README.md><p align="center">
+<p align="center">
   <img src="repo_files/hero_banner.png" width="600"/>
   <br>
   <em>Model Evaluation + Interpretability Engine</em>
@@ -482,7 +482,7 @@ Generative AI tools (Gemini 2.5-PRO, ChatGPT 4o - 4.1) were used throughout this
 
 ## 📦 Licensing
 
-This project is licensed under the [MIT License](LICENSE).</file>
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
