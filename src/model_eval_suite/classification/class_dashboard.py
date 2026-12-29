@@ -84,7 +84,7 @@ class EvaluationDashboard:
             found_key = next((key for key in metric_info["keys"] if key in self.metrics), None)
             if found_key:
                 value = self.metrics[found_key]
-                kpi_html = f"""<p style="font-size: 24px; font-weight: bold; margin: 0; color: #0366d6;">{value:{metric_info['format']}}</p>"""
+                kpi_html = f"""<p style="font-size: 24px; font-weight: bold; margin: 0; color: #0366d6;">{value:{metric_info["format"]}}</p>"""
 
                 if self.baseline_metrics:
                     baseline_value = self._find_baseline_value(metric_info["keys"])  # type: ignore[arg-type]

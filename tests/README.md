@@ -80,10 +80,11 @@ Use shared fixtures from `conftest.py`:
 ```python
 import pytest
 
+
 def test_my_function(sample_classification_data, temp_dir):
     """Test description."""
     # Arrange
-    X = sample_classification_data.drop('target', axis=1)
+    X = sample_classification_data.drop("target", axis=1)
 
     # Act
     result = my_function(X)

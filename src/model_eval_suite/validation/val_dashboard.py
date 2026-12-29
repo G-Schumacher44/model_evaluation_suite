@@ -96,7 +96,7 @@ class ValidationDashboard:
                 delta = value - baseline_val if baseline_val is not None else None
                 card_html = f"""<div style="text-align: center;">
                     <p style="font-size: 14px; margin: 0; color: #586069;">{metric_info["label"]}</p>
-                    <p style="font-size: 24px; font-weight: bold; margin: 0; color: #0366d6;">{value:{metric_info['format']}}</p>
+                    <p style="font-size: 24px; font-weight: bold; margin: 0; color: #0366d6;">{value:{metric_info["format"]}}</p>
                 """
 
                 # Show delta vs baseline for all supported metrics (single line, no inner loop)
